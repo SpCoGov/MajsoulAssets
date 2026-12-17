@@ -1,11 +1,11 @@
 {
-  "product_version": "4.0.51",
+  "product_version": "4.0.52",
   "bundle_profile": "ASTC",
-  "bundle_hash": "d624a20f6e57699c1e331c83e7bd3a91804f93c3",
-  "bundles": 7402,
-  "Texture2D": 14860,
-  "Sprite": 15741,
-  "AudioClip": 20205,
-  "failed": 25,
-  "AudioClipMissing": 26
+  "bundle_hash": "0960fd3a4c1c7525bbf31a41c1ff76545b872b6c",
+  "bundles": 7577,
+  "Texture2D": 15422,
+  "Sprite": 15985,
+  "AudioClip": 20506,
+  "failed": 26,
+  "AudioClipMissing": 25
 }
